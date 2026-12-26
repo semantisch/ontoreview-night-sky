@@ -1,0 +1,190 @@
+{
+ "title": "Night Sky Atlas",
+ "iri": "https://example.org/sky",
+ "version": "1.0",
+ "namespace": "https://example.org/sky#",
+ "prefix": "sky",
+ "description": "A small vocabulary for describing what we observe in the night sky and which instruments we use.",
+ "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "creators": [
+  "Night Sky Atlas example project"
+ ],
+ "prefixes": {
+  "dct": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "sky": "https://example.org/sky#",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "counts": {
+  "class": 4,
+  "object_property": 2,
+  "datatype_property": 1,
+  "annotation_property": 7,
+  "individual": 1,
+  "triples": 56
+ },
+ "terms": [
+  {
+   "iri": "https://example.org/sky#CelestialObject",
+   "curie": "sky:CelestialObject",
+   "kind": "class",
+   "label": "Celestial object",
+   "definition": "A naturally occurring object in space.",
+   "subclasses": [
+    "sky:Star"
+   ]
+  },
+  {
+   "iri": "https://example.org/sky#Observation",
+   "curie": "sky:Observation",
+   "kind": "class",
+   "label": "Observation",
+   "definition": "A record of a celestial object seen at a particular time."
+  },
+  {
+   "iri": "https://example.org/sky#Star",
+   "curie": "sky:Star",
+   "kind": "class",
+   "label": "Star",
+   "definition": "A luminous body of plasma held together by its own gravity.",
+   "superclasses": [
+    "sky:CelestialObject"
+   ]
+  },
+  {
+   "iri": "https://example.org/sky#Telescope",
+   "curie": "sky:Telescope",
+   "kind": "class",
+   "label": "Telescope",
+   "definition": "An instrument used to observe distant objects."
+  },
+  {
+   "iri": "https://example.org/sky#madeWith",
+   "curie": "sky:madeWith",
+   "kind": "object_property",
+   "label": "Made with",
+   "definition": "The telescope used for the observation.",
+   "domain": [
+    "sky:Observation"
+   ],
+   "range": [
+    "sky:Telescope"
+   ]
+  },
+  {
+   "iri": "https://example.org/sky#observedObject",
+   "curie": "sky:observedObject",
+   "kind": "object_property",
+   "label": "Observed object",
+   "definition": "The celestial object recorded in an observation.",
+   "domain": [
+    "sky:Observation"
+   ],
+   "range": [
+    "sky:CelestialObject"
+   ]
+  },
+  {
+   "iri": "https://example.org/sky#observedAt",
+   "curie": "sky:observedAt",
+   "kind": "datatype_property",
+   "label": "Observation time",
+   "definition": "The date and time when the observation was made.",
+   "domain": [
+    "sky:Observation"
+   ],
+   "range": [
+    "xsd:dateTime"
+   ]
+  },
+  {
+   "iri": "http://purl.org/dc/terms/creator",
+   "curie": "dct:creator",
+   "kind": "annotation_property",
+   "label": "creator"
+  },
+  {
+   "iri": "http://www.w3.org/2004/02/skos/core#definition",
+   "curie": "skos:definition",
+   "kind": "annotation_property",
+   "label": "definition"
+  },
+  {
+   "iri": "http://purl.org/dc/terms/description",
+   "curie": "dct:description",
+   "kind": "annotation_property",
+   "label": "description"
+  },
+  {
+   "iri": "http://www.w3.org/2000/01/rdf-schema#label",
+   "curie": "rdfs:label",
+   "kind": "annotation_property",
+   "label": "label"
+  },
+  {
+   "iri": "http://purl.org/dc/terms/license",
+   "curie": "dct:license",
+   "kind": "annotation_property",
+   "label": "license"
+  },
+  {
+   "iri": "http://purl.org/dc/terms/title",
+   "curie": "dct:title",
+   "kind": "annotation_property",
+   "label": "title"
+  },
+  {
+   "iri": "http://www.w3.org/2002/07/owl#versionInfo",
+   "curie": "owl:versionInfo",
+   "kind": "annotation_property",
+   "label": "versionInfo"
+  },
+  {
+   "iri": "https://example.org/sky#Sirius",
+   "curie": "sky:Sirius",
+   "kind": "individual",
+   "label": "Sirius",
+   "definition": "The brightest star in the night sky as seen from Earth.",
+   "types": [
+    "sky:Star"
+   ]
+  }
+ ],
+ "competency_questions": [],
+ "provenance": {
+  "source": {
+   "name": "input.ttl",
+   "location": "input.ttl",
+   "sha256": "186a336537772ba5cfbf1b1de8cb177c530f4df3ca62385d767e565c86866148",
+   "size": 2850
+  },
+  "tool": {
+   "name": "OntoReview",
+   "version": "1.0.13"
+  },
+  "generated": "2026-12-26T01:16:56+00:00",
+  "checks": [
+   "OntoReview checks"
+  ],
+  "events": [
+   {
+    "when": "2026-12-26T01:16:55+00:00",
+    "date_only": false,
+    "title": "Documentation build started",
+    "detail": "From input.ttl",
+    "kind": "build"
+   },
+   {
+    "when": "2026-12-26T01:16:56+00:00",
+    "date_only": false,
+    "title": "Documentation generated",
+    "detail": "OntoReview 1.0.13; checks: OntoReview checks",
+    "kind": "build"
+   }
+  ],
+  "fixes": null
+ }
+}

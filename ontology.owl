@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://example.org/sky#madeWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">Made with</rdfs:label>
+    <rdfs:label xml:lang="de">Beobachtet mit</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/sky#Observation"/>
+    <rdfs:range rdf:resource="https://example.org/sky#Telescope"/>
+    <skos:definition xml:lang="en">The telescope used for the observation.</skos:definition>
+    <skos:definition xml:lang="de">Das für die Beobachtung verwendete Teleskop.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/sky#Star">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/sky#CelestialObject"/>
+    <rdfs:label xml:lang="en">Star</rdfs:label>
+    <rdfs:label xml:lang="de">Stern</rdfs:label>
+    <skos:definition xml:lang="en">A luminous body of plasma held together by its own gravity.</skos:definition>
+    <skos:definition xml:lang="de">Eine leuchtende Plasmakugel, die durch ihre eigene Schwerkraft zusammengehalten wird.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/sky#observedObject">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">Observed object</rdfs:label>
+    <rdfs:label xml:lang="de">Beobachtetes Objekt</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/sky#Observation"/>
+    <rdfs:range rdf:resource="https://example.org/sky#CelestialObject"/>
+    <skos:definition xml:lang="en">The celestial object recorded in an observation.</skos:definition>
+    <skos:definition xml:lang="de">Der bei einer Beobachtung erfasste Himmelskörper.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/sky#observedAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">Observation time</rdfs:label>
+    <rdfs:label xml:lang="de">Beobachtungszeit</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/sky#Observation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <skos:definition xml:lang="en">The date and time when the observation was made.</skos:definition>
+    <skos:definition xml:lang="de">Datum und Uhrzeit der Beobachtung.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/sky">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>1.0</owl:versionInfo>
+    <dct:title xml:lang="en">Night Sky Atlas</dct:title>
+    <dct:title xml:lang="de">Atlas des Nachthimmels</dct:title>
+    <dct:description xml:lang="en">A small vocabulary for describing what we observe in the night sky and which instruments we use.</dct:description>
+    <dct:description xml:lang="de">Ein kleines Vokabular für Beobachtungen am Nachthimmel und die verwendeten Instrumente.</dct:description>
+    <dct:creator>Night Sky Atlas example project</dct:creator>
+    <dct:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/sky#Telescope">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Telescope</rdfs:label>
+    <rdfs:label xml:lang="de">Teleskop</rdfs:label>
+    <skos:definition xml:lang="en">An instrument used to observe distant objects.</skos:definition>
+    <skos:definition xml:lang="de">Ein Instrument zur Beobachtung entfernter Objekte.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/sky#CelestialObject">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Celestial object</rdfs:label>
+    <rdfs:label xml:lang="de">Himmelskörper</rdfs:label>
+    <skos:definition xml:lang="en">A naturally occurring object in space.</skos:definition>
+    <skos:definition xml:lang="de">Ein natürliches Objekt im Weltraum.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/sky#Observation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Observation</rdfs:label>
+    <rdfs:label xml:lang="de">Beobachtung</rdfs:label>
+    <skos:definition xml:lang="en">A record of a celestial object seen at a particular time.</skos:definition>
+    <skos:definition xml:lang="de">Die Aufzeichnung eines Himmelskörpers zu einer bestimmten Zeit.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/sky#Sirius">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/sky#Star"/>
+    <rdfs:label xml:lang="en">Sirius</rdfs:label>
+    <rdfs:label xml:lang="de">Sirius</rdfs:label>
+    <skos:definition xml:lang="en">The brightest star in the night sky as seen from Earth.</skos:definition>
+    <skos:definition xml:lang="de">Der hellste Stern am Nachthimmel von der Erde aus gesehen.</skos:definition>
+  </rdf:Description>
+</rdf:RDF>

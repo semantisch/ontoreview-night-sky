@@ -1,0 +1,72 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sky: <https://example.org/sky#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/sky> a owl:Ontology ;
+    dct:creator "Night Sky Atlas example project" ;
+    dct:description "Ein kleines Vokabular für Beobachtungen am Nachthimmel und die verwendeten Instrumente."@de,
+        "A small vocabulary for describing what we observe in the night sky and which instruments we use."@en ;
+    dct:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dct:title "Atlas des Nachthimmels"@de,
+        "Night Sky Atlas"@en ;
+    owl:versionInfo "1.0" .
+
+sky:Sirius a owl:NamedIndividual,
+        sky:Star ;
+    rdfs:label "Sirius"@de,
+        "Sirius"@en ;
+    skos:definition "Der hellste Stern am Nachthimmel von der Erde aus gesehen."@de,
+        "The brightest star in the night sky as seen from Earth."@en .
+
+sky:madeWith a owl:ObjectProperty ;
+    rdfs:label "Beobachtet mit"@de,
+        "Made with"@en ;
+    rdfs:domain sky:Observation ;
+    rdfs:range sky:Telescope ;
+    skos:definition "Das für die Beobachtung verwendete Teleskop."@de,
+        "The telescope used for the observation."@en .
+
+sky:observedAt a owl:DatatypeProperty ;
+    rdfs:label "Beobachtungszeit"@de,
+        "Observation time"@en ;
+    rdfs:domain sky:Observation ;
+    rdfs:range xsd:dateTime ;
+    skos:definition "Datum und Uhrzeit der Beobachtung."@de,
+        "The date and time when the observation was made."@en .
+
+sky:observedObject a owl:ObjectProperty ;
+    rdfs:label "Beobachtetes Objekt"@de,
+        "Observed object"@en ;
+    rdfs:domain sky:Observation ;
+    rdfs:range sky:CelestialObject ;
+    skos:definition "Der bei einer Beobachtung erfasste Himmelskörper."@de,
+        "The celestial object recorded in an observation."@en .
+
+sky:Star a owl:Class ;
+    rdfs:label "Stern"@de,
+        "Star"@en ;
+    rdfs:subClassOf sky:CelestialObject ;
+    skos:definition "Eine leuchtende Plasmakugel, die durch ihre eigene Schwerkraft zusammengehalten wird."@de,
+        "A luminous body of plasma held together by its own gravity."@en .
+
+sky:Telescope a owl:Class ;
+    rdfs:label "Teleskop"@de,
+        "Telescope"@en ;
+    skos:definition "Ein Instrument zur Beobachtung entfernter Objekte."@de,
+        "An instrument used to observe distant objects."@en .
+
+sky:CelestialObject a owl:Class ;
+    rdfs:label "Himmelskörper"@de,
+        "Celestial object"@en ;
+    skos:definition "Ein natürliches Objekt im Weltraum."@de,
+        "A naturally occurring object in space."@en .
+
+sky:Observation a owl:Class ;
+    rdfs:label "Beobachtung"@de,
+        "Observation"@en ;
+    skos:definition "Die Aufzeichnung eines Himmelskörpers zu einer bestimmten Zeit."@de,
+        "A record of a celestial object seen at a particular time."@en .
+

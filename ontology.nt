@@ -1,0 +1,56 @@
+<https://example.org/sky#madeWith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://example.org/sky#Star> <http://www.w3.org/2004/02/skos/core#definition> "A luminous body of plasma held together by its own gravity."@en .
+<https://example.org/sky#madeWith> <http://www.w3.org/2000/01/rdf-schema#domain> <https://example.org/sky#Observation> .
+<https://example.org/sky#observedObject> <http://www.w3.org/2000/01/rdf-schema#domain> <https://example.org/sky#Observation> .
+<https://example.org/sky#observedAt> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://example.org/sky#madeWith> <http://www.w3.org/2004/02/skos/core#definition> "Das für die Beobachtung verwendete Teleskop."@de .
+<https://example.org/sky> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://example.org/sky> <http://purl.org/dc/terms/title> "Night Sky Atlas"@en .
+<https://example.org/sky> <http://purl.org/dc/terms/creator> "Night Sky Atlas example project" .
+<https://example.org/sky> <http://purl.org/dc/terms/license> <https://creativecommons.org/publicdomain/zero/1.0/> .
+<https://example.org/sky#Telescope> <http://www.w3.org/2000/01/rdf-schema#label> "Telescope"@en .
+<https://example.org/sky> <http://purl.org/dc/terms/description> "Ein kleines Vokabular für Beobachtungen am Nachthimmel und die verwendeten Instrumente."@de .
+<https://example.org/sky#CelestialObject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://example.org/sky#observedAt> <http://www.w3.org/2004/02/skos/core#definition> "Datum und Uhrzeit der Beobachtung."@de .
+<https://example.org/sky#Telescope> <http://www.w3.org/2000/01/rdf-schema#label> "Teleskop"@de .
+<https://example.org/sky#Star> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://example.org/sky> <http://purl.org/dc/terms/description> "A small vocabulary for describing what we observe in the night sky and which instruments we use."@en .
+<https://example.org/sky#madeWith> <http://www.w3.org/2004/02/skos/core#definition> "The telescope used for the observation."@en .
+<https://example.org/sky#CelestialObject> <http://www.w3.org/2000/01/rdf-schema#label> "Himmelskörper"@de .
+<https://example.org/sky#CelestialObject> <http://www.w3.org/2004/02/skos/core#definition> "A naturally occurring object in space."@en .
+<https://example.org/sky#observedAt> <http://www.w3.org/2004/02/skos/core#definition> "The date and time when the observation was made."@en .
+<https://example.org/sky#Telescope> <http://www.w3.org/2004/02/skos/core#definition> "Ein Instrument zur Beobachtung entfernter Objekte."@de .
+<https://example.org/sky#observedObject> <http://www.w3.org/2004/02/skos/core#definition> "The celestial object recorded in an observation."@en .
+<https://example.org/sky#observedObject> <http://www.w3.org/2004/02/skos/core#definition> "Der bei einer Beobachtung erfasste Himmelskörper."@de .
+<https://example.org/sky#madeWith> <http://www.w3.org/2000/01/rdf-schema#label> "Made with"@en .
+<https://example.org/sky#madeWith> <http://www.w3.org/2000/01/rdf-schema#label> "Beobachtet mit"@de .
+<https://example.org/sky#Star> <http://www.w3.org/2000/01/rdf-schema#label> "Stern"@de .
+<https://example.org/sky#Observation> <http://www.w3.org/2000/01/rdf-schema#label> "Observation"@en .
+<https://example.org/sky#CelestialObject> <http://www.w3.org/2004/02/skos/core#definition> "Ein natürliches Objekt im Weltraum."@de .
+<https://example.org/sky#Sirius> <http://www.w3.org/2004/02/skos/core#definition> "Der hellste Stern am Nachthimmel von der Erde aus gesehen."@de .
+<https://example.org/sky#Star> <http://www.w3.org/2004/02/skos/core#definition> "Eine leuchtende Plasmakugel, die durch ihre eigene Schwerkraft zusammengehalten wird."@de .
+<https://example.org/sky#Star> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://example.org/sky#CelestialObject> .
+<https://example.org/sky#Sirius> <http://www.w3.org/2000/01/rdf-schema#label> "Sirius"@en .
+<https://example.org/sky> <http://www.w3.org/2002/07/owl#versionInfo> "1.0" .
+<https://example.org/sky#CelestialObject> <http://www.w3.org/2000/01/rdf-schema#label> "Celestial object"@en .
+<https://example.org/sky#Sirius> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/sky#Star> .
+<https://example.org/sky#Observation> <http://www.w3.org/2004/02/skos/core#definition> "A record of a celestial object seen at a particular time."@en .
+<https://example.org/sky#Telescope> <http://www.w3.org/2004/02/skos/core#definition> "An instrument used to observe distant objects."@en .
+<https://example.org/sky#Sirius> <http://www.w3.org/2004/02/skos/core#definition> "The brightest star in the night sky as seen from Earth."@en .
+<https://example.org/sky#observedObject> <http://www.w3.org/2000/01/rdf-schema#range> <https://example.org/sky#CelestialObject> .
+<https://example.org/sky> <http://purl.org/dc/terms/title> "Atlas des Nachthimmels"@de .
+<https://example.org/sky#observedAt> <http://www.w3.org/2000/01/rdf-schema#label> "Beobachtungszeit"@de .
+<https://example.org/sky#observedAt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://example.org/sky#observedAt> <http://www.w3.org/2000/01/rdf-schema#label> "Observation time"@en .
+<https://example.org/sky#observedObject> <http://www.w3.org/2000/01/rdf-schema#label> "Beobachtetes Objekt"@de .
+<https://example.org/sky#Star> <http://www.w3.org/2000/01/rdf-schema#label> "Star"@en .
+<https://example.org/sky#Observation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://example.org/sky#madeWith> <http://www.w3.org/2000/01/rdf-schema#range> <https://example.org/sky#Telescope> .
+<https://example.org/sky#Observation> <http://www.w3.org/2004/02/skos/core#definition> "Die Aufzeichnung eines Himmelskörpers zu einer bestimmten Zeit."@de .
+<https://example.org/sky#observedObject> <http://www.w3.org/2000/01/rdf-schema#label> "Observed object"@en .
+<https://example.org/sky#Sirius> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://example.org/sky#Sirius> <http://www.w3.org/2000/01/rdf-schema#label> "Sirius"@de .
+<https://example.org/sky#observedObject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://example.org/sky#Observation> <http://www.w3.org/2000/01/rdf-schema#label> "Beobachtung"@de .
+<https://example.org/sky#observedAt> <http://www.w3.org/2000/01/rdf-schema#domain> <https://example.org/sky#Observation> .
+<https://example.org/sky#Telescope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .

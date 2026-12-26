@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en" data-font="serif" data-width="wide">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annotation properties · Night Sky Atlas</title>
+<meta name="description" content="A small vocabulary for describing what we observe in the night sky and which instruments we use."><meta name="generator" content="OntoReview 1.0.13">
+<link rel="alternate" type="text/turtle" href="ontology.ttl" title="Turtle">
+<link rel="alternate" type="application/rdf+xml" href="ontology.owl" title="RDF/XML">
+<link rel="alternate" type="application/ld+json" href="ontology.jsonld" title="JSON-LD">
+<link rel="alternate" type="application/n-triples" href="ontology.nt" title="N-Triples">
+<link rel="alternate" type="text/markdown" href="annotation-properties.md" title="Markdown">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt"><link rel="stylesheet" href="assets/ontoreview.css?v=6b2f1588">
+<script>try{var m=localStorage.getItem("ontoreview-theme");if(m)document.documentElement.dataset.theme=m;var z=localStorage.getItem("ontoreview-textsize");if(z)document.documentElement.dataset.textsize=z}catch(e){}</script>
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="a11y-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<header class="mobilebar">
+  <button class="textbtn" data-action="menu" aria-controls="sidebar" aria-expanded="false">Contents</button>
+  <a class="mobilebar-title" href="index.html">Night Sky Atlas</a>
+  <button class="textbtn" data-action="search">Search</button>
+</header>
+
+<div class="layout">
+  <aside class="toc" id="sidebar">
+<div class="toc-inner">
+  <a class="toc-title" href="index.html">Night Sky Atlas</a>
+<div class="toc-version">Version 1.0</div>
+  <button class="toc-search" data-action="search" aria-label="Search">
+    <span>Search…</span><span class="toc-key">/</span>
+  </button>
+
+  <nav aria-label="Contents">
+    <ol class="toc-list">
+      <li>
+        <a href="index.html#overview" data-section="overview"><span class="secno">1</span><span class="toc-label">Overview</span></a>
+      </li>
+      <li>
+        <a href="graph.html#graph" data-section="graph"><span class="secno">2</span><span class="toc-label">Visualization</span></a>
+      </li>
+      <li>
+        <a href="index.html#namespaces" data-section="namespaces"><span class="secno">3</span><span class="toc-label">Namespaces</span></a>
+      </li>
+      <li>
+        <a href="classes.html#classes" data-section="classes"><span class="secno">4</span><span class="toc-label">Terms</span></a>
+        <ol>
+          <li class="toc-kind">
+            <details>
+              <summary><a href="classes.html#classes" data-section="classes"><span class="secno">4.1</span><span class="toc-label">Classes</span><span class="toc-count">4</span></a><span class="toc-toggle" title="Expand" aria-hidden="true"></span></summary>
+              <div class="toc-tree"><ul class="tree"><li><details><summary><a href="classes.html#CelestialObject" class="ref" title="sky:CelestialObject">Celestial object</a></summary><ul class="tree"><li><span class="leaf"><a href="classes.html#Star" class="ref" title="sky:Star">Star</a></span></li></ul></details></li><li><span class="leaf"><a href="classes.html#Observation" class="ref" title="sky:Observation">Observation</a></span></li><li><span class="leaf"><a href="classes.html#Telescope" class="ref" title="sky:Telescope">Telescope</a></span></li></ul></div>
+            </details>
+          </li>
+          <li class="toc-kind">
+            <details>
+              <summary><a href="object-properties.html#object-properties" data-section="object-properties"><span class="secno">4.2</span><span class="toc-label">Object properties</span><span class="toc-count">2</span></a><span class="toc-toggle" title="Expand" aria-hidden="true"></span></summary>
+              <div class="toc-tree"><ul class="tree"><li><span class="leaf"><a href="object-properties.html#madeWith" class="ref" title="sky:madeWith">Made with</a></span></li><li><span class="leaf"><a href="object-properties.html#observedObject" class="ref" title="sky:observedObject">Observed object</a></span></li></ul></div>
+            </details>
+          </li>
+          <li class="toc-kind">
+            <details>
+              <summary><a href="datatype-properties.html#datatype-properties" data-section="datatype-properties"><span class="secno">4.3</span><span class="toc-label">Datatype properties</span><span class="toc-count">1</span></a><span class="toc-toggle" title="Expand" aria-hidden="true"></span></summary>
+              <div class="toc-tree"><ul class="tree"><li><span class="leaf"><a href="datatype-properties.html#observedAt" class="ref" title="sky:observedAt">Observation time</a></span></li></ul></div>
+            </details>
+          </li>
+          <li class="toc-kind">
+            <details open>
+              <summary><a href="#annotation-properties" data-section="annotation-properties" class="active"><span class="secno">4.4</span><span class="toc-label">Annotation properties</span><span class="toc-count">7</span></a><span class="toc-toggle" title="Expand" aria-hidden="true"></span></summary>
+              <div class="toc-tree"><ul class="tree"><li><span class="leaf"><a href="annotation-properties.html#creator" class="ref" title="dct:creator">creator</a></span></li><li><span class="leaf"><a href="annotation-properties.html#definition" class="ref" title="skos:definition">definition</a></span></li><li><span class="leaf"><a href="annotation-properties.html#description" class="ref" title="dct:description">description</a></span></li><li><span class="leaf"><a href="annotation-properties.html#label" class="ref" title="rdfs:label">label</a></span></li><li><span class="leaf"><a href="annotation-properties.html#license" class="ref" title="dct:license">license</a></span></li><li><span class="leaf"><a href="annotation-properties.html#title" class="ref" title="dct:title">title</a></span></li><li><span class="leaf"><a href="annotation-properties.html#versionInfo" class="ref" title="owl:versionInfo">versionInfo</a></span></li></ul></div>
+            </details>
+          </li>
+          <li class="toc-kind">
+            <details>
+              <summary><a href="individuals.html#individuals" data-section="individuals"><span class="secno">4.5</span><span class="toc-label">Named individuals</span><span class="toc-count">1</span></a><span class="toc-toggle" title="Expand" aria-hidden="true"></span></summary>
+              <div class="toc-tree"><ul class="tree"><li><span class="leaf"><a href="individuals.html#Sirius" class="ref" title="sky:Sirius">Sirius</a></span></li></ul></div>
+            </details>
+          </li>
+        </ol>
+      </li>
+      <li>
+        <a href="quality.html#quality" data-section="quality"><span class="secno">5</span><span class="toc-label">Quality report</span></a>
+      </li>
+      <li>
+        <a href="index.html#downloads" data-section="downloads"><span class="secno">6</span><span class="toc-label">Download</span></a>
+      </li>
+      <li>
+        <a href="index.html#llm" data-section="llm"><span class="secno">7</span><span class="toc-label">For LLMs and agents</span></a>
+      </li>
+      <li>
+        <a href="index.html#citation" data-section="citation"><span class="secno">8</span><span class="toc-label">How to cite</span></a>
+      </li>
+      <li>
+        <a href="index.html#provenance" data-section="provenance"><span class="secno">9</span><span class="toc-label">Provenance</span></a>
+      </li>
+    </ol>
+  </nav>
+
+  <div class="toc-foot">
+    <label class="sr-only" for="lang-select">Language</label>
+    <select id="lang-select" data-action="lang">
+<option value="index.html" selected>English</option><option value="de/index.html">Deutsch</option>    </select>
+    <button class="textbtn" data-action="theme" data-dark="Dark" data-light="Light" aria-pressed="false">Dark</button>
+    <button class="textbtn" data-action="textsize" aria-label="Text size" title="Text size"><span aria-hidden="true">A</span><span class="textsize-val">100%</span></button>
+  </div>
+</div>  </aside>
+  <main class="main" id="main" tabindex="-1">
+<h2 class="group-title"><span class="secno">4</span> Terms</h2>
+<section class="section section-terms" id="annotation-properties">
+  <div class="section-head">
+    <h2 class="sub"><span class="secno">4.4</span> Annotation properties</h2>
+  </div>
+<article class="term" id="creator" data-kind="annotation_property">
+  <header class="term-head">
+    <h3 class="term-title"><a href="#creator">creator</a></h3>
+    <span class="term-kind">Annotation property</span>
+<span class="term-flag" title="Used as an annotation in this ontology but not declared as owl:AnnotationProperty">used, not declared</span>  </header>
+  <p class="term-iri"><code>http://purl.org/dc/terms/creator</code> <button class="copy" data-copy="http://purl.org/dc/terms/creator" aria-label="Copy IRI">copy</button></p>
+  <table class="rel">
+    <tbody>
+<tr><th scope="row">CURIE</th><td><code>dct:creator</code></td></tr><tr><th scope="row">Used on</th><td>1 resource(s) in this ontology</td></tr>    </tbody>
+  </table>
+</article>
+<article class="term" id="definition" data-kind="annotation_property">
+  <header class="term-head">
+    <h3 class="term-title"><a href="#definition">definition</a></h3>
+    <span class="term-kind">Annotation property</span>
+<span class="term-flag" title="Used as an annotation in this ontology but not declared as owl:AnnotationProperty">used, not declared</span>  </header>
+  <p class="term-iri"><code>http://www.w3.org/2004/02/skos/core#definition</code> <button class="copy" data-copy="http://www.w3.org/2004/02/skos/core#definition" aria-label="Copy IRI">copy</button></p>
+  <table class="rel">
+    <tbody>
+<tr><th scope="row">CURIE</th><td><code>skos:definition</code></td></tr><tr><th scope="row">Used on</th><td>8 resource(s) in this ontology</td></tr>    </tbody>
+  </table>
+</article>
+<article class="term" id="description" data-kind="annotation_property">
+  <header class="term-head">
+    <h3 class="term-title"><a href="#description">description</a></h3>
+    <span class="term-kind">Annotation property</span>
+<span class="term-flag" title="Used as an annotation in this ontology but not declared as owl:AnnotationProperty">used, not declared</span>  </header>
+  <p class="term-iri"><code>http://purl.org/dc/terms/description</code> <button class="copy" data-copy="http://purl.org/dc/terms/description" aria-label="Copy IRI">copy</button></p>
+  <table class="rel">
+    <tbody>
+<tr><th scope="row">CURIE</th><td><code>dct:description</code></td></tr><tr><th scope="row">Used on</th><td>1 resource(s) in this ontology</td></tr>    </tbody>
+  </table>
+</article>
+<article class="term" id="label" data-kind="annotation_property">
+  <header class="term-head">
+    <h3 class="term-title"><a href="#label">label</a></h3>
+    <span class="term-kind">Annotation property</span>
+<span class="term-flag" title="Used as an annotation in this ontology but not declared as owl:AnnotationProperty">used, not declared</span>  </header>
+  <p class="term-iri"><code>http://www.w3.org/2000/01/rdf-schema#label</code> <button class="copy" data-copy="http://www.w3.org/2000/01/rdf-schema#label" aria-label="Copy IRI">copy</button></p>
+  <table class="rel">
+    <tbody>
+<tr><th scope="row">CURIE</th><td><code>rdfs:label</code></td></tr><tr><th scope="row">Used on</th><td>8 resource(s) in this ontology</td></tr>    </tbody>
+  </table>
+</article>
+<article class="term" id="license" data-kind="annotation_property">
+  <header class="term-head">
+    <h3 class="term-title"><a href="#license">license</a></h3>
+    <span class="term-kind">Annotation property</span>
+<span class="term-flag" title="Used as an annotation in this ontology but not declared as owl:AnnotationProperty">used, not declared</span>  </header>
+  <p class="term-iri"><code>http://purl.org/dc/terms/license</code> <button class="copy" data-copy="http://purl.org/dc/terms/license" aria-label="Copy IRI">copy</button></p>
+  <table class="rel">
+    <tbody>
+<tr><th scope="row">CURIE</th><td><code>dct:license</code></td></tr><tr><th scope="row">Used on</th><td>1 resource(s) in this ontology</td></tr>    </tbody>
+  </table>
+</article>
+<article class="term" id="title" data-kind="annotation_property">
+  <header class="term-head">
+    <h3 class="term-title"><a href="#title">title</a></h3>
+    <span class="term-kind">Annotation property</span>
+<span class="term-flag" title="Used as an annotation in this ontology but not declared as owl:AnnotationProperty">used, not declared</span>  </header>
+  <p class="term-iri"><code>http://purl.org/dc/terms/title</code> <button class="copy" data-copy="http://purl.org/dc/terms/title" aria-label="Copy IRI">copy</button></p>
+  <table class="rel">
+    <tbody>
+<tr><th scope="row">CURIE</th><td><code>dct:title</code></td></tr><tr><th scope="row">Used on</th><td>1 resource(s) in this ontology</td></tr>    </tbody>
+  </table>
+</article>
+<article class="term" id="versionInfo" data-kind="annotation_property">
+  <header class="term-head">
+    <h3 class="term-title"><a href="#versionInfo">versionInfo</a></h3>
+    <span class="term-kind">Annotation property</span>
+<span class="term-flag" title="Used as an annotation in this ontology but not declared as owl:AnnotationProperty">used, not declared</span>  </header>
+  <p class="term-iri"><code>http://www.w3.org/2002/07/owl#versionInfo</code> <button class="copy" data-copy="http://www.w3.org/2002/07/owl#versionInfo" aria-label="Copy IRI">copy</button></p>
+  <table class="rel">
+    <tbody>
+<tr><th scope="row">CURIE</th><td><code>owl:versionInfo</code></td></tr><tr><th scope="row">Used on</th><td>1 resource(s) in this ontology</td></tr>    </tbody>
+  </table>
+</article>
+</section>    <footer class="colophon">
+      Generated with <a href="https://github.com/CAIRNepal/ontoreview">OntoReview</a> 1.0.13. License: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 (Public Domain)</a>.
+    </footer>
+  </main>
+</div>
+
+<div class="search-modal" id="search-modal" hidden>
+  <div class="search-backdrop" data-action="close-search"></div>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search">
+    <input id="search-input" type="search" autocomplete="off" spellcheck="false" placeholder="Search classes, properties, individuals…"
+      role="combobox" aria-label="Search" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false">
+    <ul id="search-results" class="search-results" role="listbox" aria-label="Search"></ul>
+    <p id="search-count" class="sr-only" role="status" aria-live="polite"></p>
+  </div>
+</div>
+
+<script src="ontoreview-data.js?v=6b2f1588"></script>
+<script src="assets/vendor/minisearch.min.js"></script>
+<script src="assets/ontoreview.js?v=6b2f1588"></script>
+</body>
+</html>

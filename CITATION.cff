@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this ontology, please cite it as below."
+type: dataset
+title: "Night Sky Atlas"
+version: "1.0"
+url: "https://example.org/sky"
+authors:
+  - given-names: "Night Sky Atlas example"
+    family-names: "project"
