@@ -6,15 +6,6 @@
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
-  <rdf:Description rdf:about="https://example.org/sky#madeWith">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">Made with</rdfs:label>
-    <rdfs:label xml:lang="de">Beobachtet mit</rdfs:label>
-    <rdfs:domain rdf:resource="https://example.org/sky#Observation"/>
-    <rdfs:range rdf:resource="https://example.org/sky#Telescope"/>
-    <skos:definition xml:lang="en">The telescope used for the observation.</skos:definition>
-    <skos:definition xml:lang="de">Das für die Beobachtung verwendete Teleskop.</skos:definition>
-  </rdf:Description>
   <rdf:Description rdf:about="https://example.org/sky#Star">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="https://example.org/sky#CelestialObject"/>
@@ -58,19 +49,19 @@
     <skos:definition xml:lang="en">An instrument used to observe distant objects.</skos:definition>
     <skos:definition xml:lang="de">Ein Instrument zur Beobachtung entfernter Objekte.</skos:definition>
   </rdf:Description>
-  <rdf:Description rdf:about="https://example.org/sky#CelestialObject">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Celestial object</rdfs:label>
-    <rdfs:label xml:lang="de">Himmelskörper</rdfs:label>
-    <skos:definition xml:lang="en">A naturally occurring object in space.</skos:definition>
-    <skos:definition xml:lang="de">Ein natürliches Objekt im Weltraum.</skos:definition>
-  </rdf:Description>
   <rdf:Description rdf:about="https://example.org/sky#Observation">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="en">Observation</rdfs:label>
     <rdfs:label xml:lang="de">Beobachtung</rdfs:label>
     <skos:definition xml:lang="en">A record of a celestial object seen at a particular time.</skos:definition>
     <skos:definition xml:lang="de">Die Aufzeichnung eines Himmelskörpers zu einer bestimmten Zeit.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/sky#CelestialObject">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Celestial object</rdfs:label>
+    <rdfs:label xml:lang="de">Himmelskörper</rdfs:label>
+    <skos:definition xml:lang="en">A naturally occurring object in space.</skos:definition>
+    <skos:definition xml:lang="de">Ein natürliches Objekt im Weltraum.</skos:definition>
   </rdf:Description>
   <rdf:Description rdf:about="https://example.org/sky#Sirius">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -79,5 +70,14 @@
     <rdfs:label xml:lang="de">Sirius</rdfs:label>
     <skos:definition xml:lang="en">The brightest star in the night sky as seen from Earth.</skos:definition>
     <skos:definition xml:lang="de">Der hellste Stern am Nachthimmel von der Erde aus gesehen.</skos:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/sky#madeWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">Made with</rdfs:label>
+    <rdfs:label xml:lang="de">Beobachtet mit</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/sky#Observation"/>
+    <rdfs:range rdf:resource="https://example.org/sky#Telescope"/>
+    <skos:definition xml:lang="en">The telescope used for the observation.</skos:definition>
+    <skos:definition xml:lang="de">Das für die Beobachtung verwendete Teleskop.</skos:definition>
   </rdf:Description>
 </rdf:RDF>

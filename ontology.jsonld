@@ -1,67 +1,5 @@
 [
   {
-    "@id": "https://example.org/sky#madeWith",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://example.org/sky#Observation"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Made with"
-      },
-      {
-        "@language": "de",
-        "@value": "Beobachtet mit"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "https://example.org/sky#Telescope"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#definition": [
-      {
-        "@language": "en",
-        "@value": "The telescope used for the observation."
-      },
-      {
-        "@language": "de",
-        "@value": "Das für die Beobachtung verwendete Teleskop."
-      }
-    ]
-  },
-  {
-    "@id": "https://example.org/sky#Observation",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Observation"
-      },
-      {
-        "@language": "de",
-        "@value": "Beobachtung"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#definition": [
-      {
-        "@language": "en",
-        "@value": "A record of a celestial object seen at a particular time."
-      },
-      {
-        "@language": "de",
-        "@value": "Die Aufzeichnung eines Himmelskörpers zu einer bestimmten Zeit."
-      }
-    ]
-  },
-  {
     "@id": "https://example.org/sky#observedObject",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty"
@@ -98,28 +36,69 @@
     ]
   },
   {
-    "@id": "https://example.org/sky#CelestialObject",
+    "@id": "https://example.org/sky#madeWith",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://example.org/sky#Observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Made with"
+      },
+      {
+        "@language": "de",
+        "@value": "Beobachtet mit"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://example.org/sky#Telescope"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The telescope used for the observation."
+      },
+      {
+        "@language": "de",
+        "@value": "Das für die Beobachtung verwendete Teleskop."
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/sky#Star",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Celestial object"
+        "@value": "Star"
       },
       {
         "@language": "de",
-        "@value": "Himmelskörper"
+        "@value": "Stern"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://example.org/sky#CelestialObject"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
       {
         "@language": "en",
-        "@value": "A naturally occurring object in space."
+        "@value": "A luminous body of plasma held together by its own gravity."
       },
       {
         "@language": "de",
-        "@value": "Ein natürliches Objekt im Weltraum."
+        "@value": "Eine leuchtende Plasmakugel, die durch ihre eigene Schwerkraft zusammengehalten wird."
       }
     ]
   },
@@ -165,33 +144,107 @@
     ]
   },
   {
-    "@id": "https://example.org/sky#Star",
+    "@id": "https://example.org/sky#Telescope",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Star"
+        "@value": "Telescope"
       },
       {
         "@language": "de",
-        "@value": "Stern"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
-      {
-        "@id": "https://example.org/sky#CelestialObject"
+        "@value": "Teleskop"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
       {
         "@language": "en",
-        "@value": "A luminous body of plasma held together by its own gravity."
+        "@value": "An instrument used to observe distant objects."
       },
       {
         "@language": "de",
-        "@value": "Eine leuchtende Plasmakugel, die durch ihre eigene Schwerkraft zusammengehalten wird."
+        "@value": "Ein Instrument zur Beobachtung entfernter Objekte."
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/sky#Observation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Observation"
+      },
+      {
+        "@language": "de",
+        "@value": "Beobachtung"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "A record of a celestial object seen at a particular time."
+      },
+      {
+        "@language": "de",
+        "@value": "Die Aufzeichnung eines Himmelskörpers zu einer bestimmten Zeit."
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/sky#Sirius",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://example.org/sky#Star"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Sirius"
+      },
+      {
+        "@language": "de",
+        "@value": "Sirius"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The brightest star in the night sky as seen from Earth."
+      },
+      {
+        "@language": "de",
+        "@value": "Der hellste Stern am Nachthimmel von der Erde aus gesehen."
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/sky#CelestialObject",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Celestial object"
+      },
+      {
+        "@language": "de",
+        "@value": "Himmelskörper"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "A naturally occurring object in space."
+      },
+      {
+        "@language": "de",
+        "@value": "Ein natürliches Objekt im Weltraum."
       }
     ]
   },
@@ -228,59 +281,6 @@
       {
         "@language": "de",
         "@value": "Datum und Uhrzeit der Beobachtung."
-      }
-    ]
-  },
-  {
-    "@id": "https://example.org/sky#Sirius",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#NamedIndividual",
-      "https://example.org/sky#Star"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Sirius"
-      },
-      {
-        "@language": "de",
-        "@value": "Sirius"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#definition": [
-      {
-        "@language": "en",
-        "@value": "The brightest star in the night sky as seen from Earth."
-      },
-      {
-        "@language": "de",
-        "@value": "Der hellste Stern am Nachthimmel von der Erde aus gesehen."
-      }
-    ]
-  },
-  {
-    "@id": "https://example.org/sky#Telescope",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Telescope"
-      },
-      {
-        "@language": "de",
-        "@value": "Teleskop"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#definition": [
-      {
-        "@language": "en",
-        "@value": "An instrument used to observe distant objects."
-      },
-      {
-        "@language": "de",
-        "@value": "Ein Instrument zur Beobachtung entfernter Objekte."
       }
     ]
   }

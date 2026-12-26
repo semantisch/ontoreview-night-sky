@@ -3,7 +3,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <urn:ontoreview:documentation> a prov:Entity ;
-    prov:generatedAtTime "2026-12-26T01:16:56+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-26T01:24:10+00:00"^^xsd:dateTime ;
     prov:wasDerivedFrom <https://example.org/sky> ;
     prov:wasGeneratedBy <urn:ontoreview:build> .
 
@@ -11,8 +11,8 @@
     dcterms:title "Night Sky Atlas" .
 
 <urn:ontoreview:build> a prov:Activity ;
-    prov:endedAtTime "2026-12-26T01:16:56+00:00"^^xsd:dateTime ;
-    prov:startedAtTime "2026-12-26T01:16:55+00:00"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-26T01:24:10+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-26T01:24:10+00:00"^^xsd:dateTime ;
     prov:used <urn:sha256:186a336537772ba5cfbf1b1de8cb177c530f4df3ca62385d767e565c86866148>,
         "input.ttl" ;
     prov:wasAssociatedWith <https://w3id.org/ontoreview#v1.0.13> .

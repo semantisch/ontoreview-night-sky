@@ -165,20 +165,20 @@
    "name": "OntoReview",
    "version": "1.0.13"
   },
-  "generated": "2026-12-26T01:16:56+00:00",
+  "generated": "2026-12-26T01:24:10+00:00",
   "checks": [
    "OntoReview checks"
   ],
   "events": [
    {
-    "when": "2026-12-26T01:16:55+00:00",
+    "when": "2026-12-26T01:24:10+00:00",
     "date_only": false,
     "title": "Documentation build started",
     "detail": "From input.ttl",
     "kind": "build"
    },
    {
-    "when": "2026-12-26T01:16:56+00:00",
+    "when": "2026-12-26T01:24:10+00:00",
     "date_only": false,
     "title": "Documentation generated",
     "detail": "OntoReview 1.0.13; checks: OntoReview checks",
